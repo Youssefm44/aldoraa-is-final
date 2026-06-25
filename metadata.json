@@ -1,0 +1,6 @@
+{
+  "name": "Al-Dorra Bookstore",
+  "description": "شركة الدرة الدولية للطباعة والتوزيع - الموزع المعتمد لجميع مؤلفات فضيلة الشيخ محمد بن صالح العثيمين بجمهورية مصر العربية",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
